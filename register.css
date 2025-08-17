@@ -1,0 +1,93 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('gambar/background\ ibnu.jpg') no-repeat center center fixed;
+  background-size: 100% 100%;
+  margin: 0;
+  padding: 50px 20px;
+  color: #1f2937;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #1c4532;
+}
+
+.title span {
+  color: #2f855a;
+}
+
+.form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 100px;
+}
+
+.form-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  margin-top: 18px;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  font-size: 15px;
+  transition: border 0.3s ease, background-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #000000;
+  background-color: #ffffff;
+  outline: none;
+}
+
+.form-full {
+  width: 100%;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  background-color: #3f2d07;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #276749;
+}

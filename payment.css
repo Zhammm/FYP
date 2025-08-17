@@ -1,0 +1,136 @@
+/* Base styles */
+body.bg {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f0f4fa, #ffffff);
+    margin: 0;
+    padding: 40px;
+}
+
+/* Container */
+.payment-container {
+    max-width: 500px;
+    background: #ffffff;
+    padding: 35px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+    color: #333;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    background-color: #f9f9f9;
+    transition: border 0.3s ease;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Card Layout */
+.card-flex {
+    display: flex;
+    gap: 10px;
+}
+
+.card-flex input {
+    flex: 1;
+}
+
+/* Logos */
+.card-logos {
+    margin: 10px 0;
+}
+
+.card-logos img {
+    height: 36px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Buttons */
+button {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn {
+    background-color: #007bff;
+    color: #fff;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+.back-btn {
+    background-color: transparent;
+    color: #007bff;
+    border: 2px solid #007bff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.back-btn:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Utility */
+.hidden {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .payment-container {
+        padding: 25px;
+    }
+
+    .card-flex {
+        flex-direction: column;
+    }
+}
